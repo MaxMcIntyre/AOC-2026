@@ -1,0 +1,1 @@
+curl 'https://adventofcode.com/2026/day/1/input' -X GET -H 'Cookie: session=53616c7465645f5f16e4593ffd2d03c69e20e4dccdf25b14a241bd27f547cc3154de7950e992ef13ce7ddfea69c4c9635cecbabba64752c36c73fd42614be47e' > Inputs/day01.txt
