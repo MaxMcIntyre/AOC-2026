@@ -7,6 +7,7 @@ struct AOC_2026 {
           case "1": Day01().run()
           case "2": Day02().run()
           case "3": Day03().run()
+          case "4": Day04().run()
           default: print("Day not implemented")
         }
     }
