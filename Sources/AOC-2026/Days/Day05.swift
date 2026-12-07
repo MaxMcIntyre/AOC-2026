@@ -1,13 +1,9 @@
 import Foundation
-import RegexBuilder
 
 struct Day05 {
     func run() {
-        if let lines = readLines(from: "day05.txt") {
-            let instructions = lines[0].components(separatedBy: " ")
-            print(part1(instructions))
-            print(part2(instructions))
-        }
+        print(part1())
+        print(part2())
     }
 
     func appendDigit(_ num: Int, toAppend digit: Character) -> Int {
@@ -28,7 +24,7 @@ struct Day05 {
         }
     }
 
-    func part1(_ instructions: [String]) -> Int {
+    func part1() -> Int {
         var queue = [0]
         var numbersReachable: Set<Int> = Set()
 
@@ -55,7 +51,7 @@ struct Day05 {
         return numbersReachable.reduce(0, +)
     }
 
-    func part2(_ lines: [String]) -> Int {
+    func part2() -> Int {
         var queue = [0]
         var numbersReachable: Set<Int> = Set()
 
